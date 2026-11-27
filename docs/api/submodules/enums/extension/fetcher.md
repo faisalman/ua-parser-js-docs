@@ -11,7 +11,7 @@ GOOGLE_GEMINI_DEEP_RESEARCH, GOOGLE_IMAGEPROXY, GOOGLE_PAGERENDERER,
 GOOGLE_READ_ALOUD, GOOGLE_PRODUCER, GOOGLE_SITE_VERIFICATION, 
 HUBSPOT_PAGE_FETCHER, IFRAMELY, KAKAOTALK_SCRAP, KEYBASE_BOT, 
 META_EXTERNALFETCHER, META_WHATSAPP, MICROSOFT_BINGPREVIEW, 
-MICROSOFT_PREVIEW, MISTRALAI_USER, NAVER_BLUENO, ONCRAWL_ROGERBOT, 
+MICROSOFT_PREVIEW, MISTRALAI_USER, MOZ_ROGERBOT, NAVER_BLUENO, 
 OPENAI_CHATGPT_USER, PERPLEXITY_USER, PINTEREST_BOT, SEMRUSH_SITEAUDITBOT, 
 SLACK_BOT, SLACK_BOT_LINKEXPANDING, SLACK_IMGPROXY, SNAP_URL_PREVIEW, 
 SKYPE_URIPREVIEW, TELEGRAM_BOT, UPTIMEROBOT, UPTIMEBOT, 
@@ -19,7 +19,7 @@ VERCEL_FAVICON_BOT, VERCEL_SCREENSHOT_BOT, VERCEL_BOT, VERCEL_FLAGS,
 VERCEL_TRACING, VIRUSTOTAL, X_TWITTERBOT, YANDEX_CALENDAR, YANDEX_DIRECT, 
 YANDEX_DIRECTDYN, YANDEX_DIRECTFETCHER, YANDEX_FORDOMAIN, 
 YANDEX_PAGECHECKER, YANDEX_SEARCHSHOP, YANDEX_SITELINKS, 
-YANDEX_USERPROXY, ZOOMINFO_BOT
+YANDEX_USERPROXY, ZOOM_BOT
 ```
 ::: tip
 See list of possible `browser.name` values for `Fetcher` [here](/api/submodules/extensions/fetchers).
@@ -64,8 +64,8 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Fetcher.MICROSOFT_BINGPREVIEW` | `"BingPreview"` |
 | `Extension.BrowserName.Fetcher.MICROSOFT_PREVIEW` | `"MicrosoftPreview"` |
 | `Extension.BrowserName.Fetcher.MISTRALAI_USER` | `"MistralAI-User"` |
+| `Extension.BrowserName.Fetcher.MOZ_ROGERBOT` | `"rogerbot"` |
 | `Extension.BrowserName.Fetcher.NAVER_BLUENO` | `"Blueno"` |
-| `Extension.BrowserName.Fetcher.ONCRAWL_ROGERBOT` | `"rogerbot"` |
 | `Extension.BrowserName.Fetcher.OPENAI_CHATGPT_USER` | `"ChatGPT-User"` |
 | `Extension.BrowserName.Fetcher.PERPLEXITY_USER` | `"Perplexity-User"` |
 | `Extension.BrowserName.Fetcher.PINTEREST_BOT` | `"Pinterestbot"` |
@@ -94,4 +94,4 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Fetcher.YANDEX_SEARCHSHOP` | `"YandexSearchShop"` |
 | `Extension.BrowserName.Fetcher.YANDEX_SITELINKS` | `"YandexSitelinks"` |
 | `Extension.BrowserName.Fetcher.YANDEX_USERPROXY` | `"YandexUserproxy"` |
-| `Extension.BrowserName.Fetcher.ZOOMINFO_BOT` | `"Zoombot"` |
+| `Extension.BrowserName.Fetcher.ZOOM_BOT` | `"Zoombot"` |

@@ -17,6 +17,9 @@ hero:
     - theme: alt
       text: API Reference
       link: /api/main/overview
+    - theme: alt
+      text: Data References
+      link: /info/browser/name
   image:
     src: /images/uap-logo-transparent.png
     alt: UAParser.js

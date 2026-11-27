@@ -71,9 +71,9 @@ export default defineConfig({
                     },
                     { text: 'Extending Regex', link: '/intro/extending-regex' },
                     { text: 'Migrating from v1 to v2', link: '/intro/whats-new' },
-                    { text: 'Changelog', link: '/intro/changelog' },
                     { text: 'Upgrade to UAParser.js PRO', link: '/intro/upgrade-to-pro' },
-                    { text: 'New: Using REST API', link: '/intro/rest-api' }
+                    { text: 'New: Using REST API', link: '/intro/rest-api' },
+                    { text: 'Changelog', link: '/intro/changelog' }
                 ]
             },
             {

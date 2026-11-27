@@ -1,0 +1,31 @@
+<sup>*[`Extensions Submodule`](../overview.md) > [`Fetchers`](../fetchers.md) > `Blueno`*</sup>
+
+# Blueno
+
+- **Developer:** NAVER
+- **BrowserType:** [`fetcher`](/info/browser/type/fetcher)
+
+## User-Agent Examples
+
+```sh
+facebookexternalhit/1.1 (compatible; Blueno/1.0; +http://naver.me/scrap)
+```
+
+## Code Example
+
+```js
+import { UAParser }  from 'ua-parser-js';
+import { Fetchers }  from 'ua-parser-js/extensions';
+import { Extension } from 'ua-parser-js/enums';
+
+const fetcherParser = new UAParser(Fetchers);
+const browser = fetcherParser.setUA('facebookexternalhit/1.1 (compatible; Blueno/1.0; +http://naver.me/scrap)').getBrowser();
+
+console.log(browser);
+// {name: "Blueno", version: "1.0", major: "1", type: "fetcher"}
+
+// Compare using the built-in enum
+const { Fetcher } = Extension.BrowserName;
+console.log(browser.is(Fetcher.NAVER_BLUENO));
+// true
+```

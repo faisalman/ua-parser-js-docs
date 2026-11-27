@@ -16,7 +16,6 @@ $ npm install ua-parser-js
 
 Require the library in your Node.js application:
 
-::: code-group
 
 ```js [server-useragent-only.js]
 const http = require('http');
@@ -56,6 +55,5 @@ http.createServer(function (req, res) {
 
 console.log('Server running at http://127.0.0.1:1337/');
 ```
-:::
 
 In these examples, the server listens for incoming HTTP requests and uses UAParser.js to parse the `User-Agent` header from each request (and `Sec-CH-UA-*` headers in the second example). The parsed user-agent information is then returned to the browser as a JSON response.
