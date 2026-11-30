@@ -1,3 +1,25 @@
+---
+head:
+  - - meta
+    - property: og:image
+      content: https://docs.uaparser.dev/images/detect-ios-26.png
+  - - meta
+    - property: og:image:width
+      content: "1536"
+  - - meta
+    - property: og:image:height
+      content: "1024"
+  - - meta
+    - property: og:image:alt
+      content: 'An iPhone running iOS 27 wearing an iOS 18.6 mask: the user-agent reports iOS 18.6 while UAParser.js reveals iOS 27.0'
+  - - meta
+    - name: twitter:card
+      content: summary_large_image
+  - - meta
+    - name: twitter:image
+      content: https://docs.uaparser.dev/images/detect-ios-26.png
+---
+
 # How to Detect iOS ≥ 26
 
 #### Reported iOS Version Is No Longer Reliable
@@ -5,6 +27,8 @@
 Starting with Safari on iOS 26, you can no longer rely on the User-Agent string to determine the real iOS version. This issue is because WebKit (the underlying engine developed by Apple that powers all browsers on iOS) now freezes the reported iOS version at `18.6` on newer releases:
 
 - [Safari on iOS/iPadOS/visionOS 26: "user agent string no longer lists the current version of the operating system"🡥](https://webkit.org/blog/17333/webkit-features-in-safari-26-0/#update-to-ua-string) *—Webkit Blog*
+
+![An iPhone running iOS 27 wearing an iOS 18.6 mask: the user-agent reports iOS 18.6 while UAParser.js reveals iOS 27.0](/images/detect-ios-26.webp)
 
 #### User-Agent String Examples
 
