@@ -1,4 +1,5 @@
 ---
+description: 'Safari on iOS 26 and later still reports iOS 18.6 in the user-agent. Learn how to detect the real iOS version in JavaScript with UAParser.js.'
 head:
   - - meta
     - property: og:image
@@ -24,35 +25,45 @@ head:
 
 #### Reported iOS Version Is No Longer Reliable
 
-Starting with Safari on iOS 26, you can no longer rely on the User-Agent string to determine the real iOS version. This issue is because WebKit (the underlying engine developed by Apple that powers all browsers on iOS) now freezes the reported iOS version at `18.6` on newer releases:
+iOS 26 and later cannot be reliably identified from the OS version in the user-agent string. Browsers on iOS 26 still report the operating system as `iPhone OS 18_6`:
 
-- [Safari on iOS/iPadOS/visionOS 26: "user agent string no longer lists the current version of the operating system"🡥](https://webkit.org/blog/17333/webkit-features-in-safari-26-0/#update-to-ua-string) *—Webkit Blog*
-
-![An iPhone running iOS 27 wearing an iOS 18.6 mask: the user-agent reports iOS 18.6 while UAParser.js reveals iOS 27.0](/images/detect-ios-26.webp)
+::: warning WHY?
+Starting with Safari 26, [WebKit freezes the OS version in the user-agent at `18.6`](https://webkit.org/blog/17333/webkit-features-in-safari-26-0/#update-to-ua-string). Since every browser on iOS is built on WebKit, this applies to Chrome, Firefox, and other iOS browsers as well.
+:::
 
 #### User-Agent String Examples
 
-An example of User-Agent string on iOS 18.6:
+For example, Safari on iOS 18.6 reports:
 
-- `Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1`
+```text
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1
+```
 
-Meanwhile, the User-Agent string on iOS 26:
+While Safari on iOS 26 reports:
 
-- `Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1`
+```text
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1
+```
 
-Notice that `iPhone OS` is still reported as `18_6`, even though the actual OS version is `26`. This makes common user-agent parsing unreliable for detecting newer iOS versions.
+Here, `iPhone OS 18_6` is not the actual OS version. Only the Safari version in `Version/26.0` reflects the newer release.
+
+![An iPhone running iOS 27 wearing an iOS 18.6 mask: the user-agent reports iOS 18.6 while UAParser.js reveals iOS 27.0](/images/detect-ios-26.webp)
 
 ## Detecting the Real iOS Version with UAParser.js
 
-If you're using UAParser.js version `2.0.6` or later, this issue is handled automatically as the iOS version will be correctly detected as `26.0` instead of `18.6`:
+Since version `2.0.6`, UAParser.js handles this automatically and reports the real iOS version, no additional setup required:
 
 ```js
 import { UAParser } from 'ua-parser-js';
 
-const ua = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1";
-const uap = new UAParser(ua);
-const os = uap.getOS();
+const ua = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1';
+const os = UAParser(ua).os;
 
 console.log(os);
-// { name: 'iOS', version: '26.0' }
+// { name: "iOS", version: "26.0" }
 ```
+
+## References
+
+- [`getOS()`](/api/main/get-os)
+- [WebKit Features in Safari 26.0: Update to UA String🡥](https://webkit.org/blog/17333/webkit-features-in-safari-26-0/#update-to-ua-string) *—WebKit*

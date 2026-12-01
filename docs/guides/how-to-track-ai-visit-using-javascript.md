@@ -8,7 +8,7 @@ head:
       content: "1536"
   - - meta
     - property: og:image:height
-      content: "1084"
+      content: "1024"
   - - meta
     - property: og:image:alt
       content: 'The "visitor" who read your whole site in 2 seconds probably wasn''t human: UAParser.js identifies browsers, other bots, AI crawlers, and AI assistants'
