@@ -6,10 +6,10 @@ head:
       content: https://docs.uaparser.dev/images/detect-windows-11.png
   - - meta
     - property: og:image:width
-      content: "1492"
+      content: "1536"
   - - meta
     - property: og:image:height
-      content: "1054"
+      content: "1024"
   - - meta
     - property: og:image:alt
       content: 'A Windows 11 laptop wearing a Windows 10 mask: UAParser.js reports Windows 10 from the user-agent and can reveal Windows 11 with withClientHints()'

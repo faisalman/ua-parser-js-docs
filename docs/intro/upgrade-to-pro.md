@@ -15,7 +15,7 @@ Choose the edition that fits your project. Every PRO edition is available for a 
 | Option | Best for | Price | License |
 | --- | --- | ---: | --- |
 | **PRO Personal** | Personal, non-commercial projects with unlimited deployments | **$14** | [Text🡥](https://raw.githubusercontent.com/faisalman/ua-parser-js/pro-personal/LICENSE.md) |
-| **PRO Business** | 1 commercial product, 1 deliverable or 1 top-level domain | **$29** | [Text🡥](https://raw.githubusercontent.com/faisalman/ua-parser-js/pro-business/LICENSE.md) |
+| **PRO Business** | 1 commercial end-product as 1 deliverable or deployed in 1 top-level domain | **$29** | [Text🡥](https://raw.githubusercontent.com/faisalman/ua-parser-js/pro-business/LICENSE.md) |
 | **PRO Enterprise** | Unlimited commercial products, distributions, and deployments (best option for maximum flexibility) | **$599** | [Text🡥](https://raw.githubusercontent.com/faisalman/ua-parser-js/pro-enterprise/LICENSE.md) |
 
 ### 2. Purchase the License

@@ -1,19 +1,23 @@
 # Why UAParser.js?
 
-## Trusted for a Generation of the Web. Built for What’s Next.
+## UAParser.js: Trusted by a Generation of Web. Built for What's Next
 
-UAParser.js has been around the block. It is trusted in production, actively maintained, and completely open for anyone to inspect:
+| FEATURE | DESCRIPTION |
+|---|---|
+| Battle-tested at scale | More than 100 million npm downloads every month, running in production for over a decade. |
+| Stay cutting-edge | More than 14 years of continuous maintenance keep detection up to date with new browsers, devices, operating systems, bots, and apps. |
+| Open-source by default | The source code, detection rules, release history, and issue tracker are all public on [GitHub🡥](https://github.com/faisalman/ua-parser-js), where the project has more than 10K stars. |
+| Seriously tested & secured | Unit, type, lint, e2e, and fuzz tests catch problems early, including ReDoS vulnerabilities. |
+| Used by familiar names | Found in public projects from Microsoft, Amazon, Meta, Shopify, Slack, Discord, and many more ([see the showcase🡥](https://uaparser.dev/#showcase)). |
+| Minimum dependencies | The core is small and dependency-free, so there is less to download, audit, and worry about. |
 
-- **Battle-tested at scale:** More than 100M+ npm downloads every month.
-- **Stay cutting-edge:** 14+ years of continuous maintenance keeps detection with new browsers, devices, platforms, bots, apps, etc.
-- **Open by default:** The source code, detection rules, release history, and issue tracker are all available on [GitHub🡥](https://github.com/faisalman/ua-parser-js), with over 10K+ stars.
-- **Seriously tested and secured:** Unit, type, lint, browser, and fuzz tests help catch problems early, including ReDoS vulnerabilities.
-- **Used by familiar names:** Found in public projects from Microsoft, Amazon, Meta, Shopify, Slack, Discord, and more ([see the showcase🡥](https://uaparser.dev/#showcase)).
-- **No dependency baggage:** The core stays small and dependency-free, so there is less to download, audit, and worry about.
+::: tip DESCRIBE UAPARSER.JS
 
 > "A great utility library to have when you're investigating what kind of users are visiting your website and how you can improve their UX. Supports most browsers out there." **—Gabrijel Golubić**
 
 > "For years, it has been appreciated as a valuable tool for web developers. Its ability to accurately parse user agent strings... has made it an essential library for many of us." **—LogRocket**
+
+:::
 
 ## Real-World User-Agents Are Full of Surprises
 
@@ -73,10 +77,10 @@ So, in summary, our visitor is browsing from a TikTok app on an Honor device run
 
 Phew! Thanks, UAParser.js!
 
-## In Summary: UAParser.js Turns Chaos Into Schema
+#### In Summary: UAParser.js Turns Chaos Into Schema
 
 UAParser.js simplifies user-agent detection by providing a <ins>**structured approach**</ins>. It's a clean and reliable alternative to the messy reality of real-world user-agent strings.
 
 Say no more to complicated user-agent strings. UAParser.js <em>automagically</em> turns them into <ins>well-structured</ins> data:
 
-![Illustration](/images/illustration.png)
+![A tangle of user-agent fragments passes through UAParser.js and comes out as structured browser, engine, device, and OS data](/images/why-uaparser-js.webp)

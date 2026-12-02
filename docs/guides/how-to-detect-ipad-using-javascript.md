@@ -1,3 +1,26 @@
+---
+description: 'Safari on iPad identifies itself as a Macintosh in the user-agent. Learn how to detect iPad in JavaScript using feature detection with UAParser.js.'
+head:
+  - - meta
+    - property: og:image
+      content: https://docs.uaparser.dev/images/detect-ipad.png
+  - - meta
+    - property: og:image:width
+      content: "1536"
+  - - meta
+    - property: og:image:height
+      content: "1024"
+  - - meta
+    - property: og:image:alt
+      content: 'An iPad in a cardboard Mac costume, given away by a touch: UAParser.js reports Macintosh from the user-agent and can reveal iPad with withFeatureCheck()'
+  - - meta
+    - name: twitter:card
+      content: summary_large_image
+  - - meta
+    - name: twitter:image
+      content: https://docs.uaparser.dev/images/detect-ipad.png
+---
+
 # How to Detect iPad using JavaScript
 
 #### Reported OS on iPad Is No Longer Reliable
@@ -11,6 +34,8 @@ However, starting from iPadOS 13, Apple forces Safari to use desktop mode by def
 - `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Safari/605.1.15`
 
 This makes user-agent detection not reliable when detecting iPad. 
+
+![An iPad in a cardboard Mac costume, given away by a touch: UAParser.js reports Macintosh from the user-agent and can reveal iPad with withFeatureCheck()](/images/detect-ipad.webp)
 
 ## Detecting iPad with UAParser.js
 

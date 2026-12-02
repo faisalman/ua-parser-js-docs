@@ -1,3 +1,26 @@
+---
+description: 'Browsers cap the macOS version in the user-agent at 10.15.7. Learn how to detect the real macOS version in JavaScript using Client Hints with UAParser.js.'
+head:
+  - - meta
+    - property: og:image
+      content: https://docs.uaparser.dev/images/detect-macos-10157.png
+  - - meta
+    - property: og:image:width
+      content: "1536"
+  - - meta
+    - property: og:image:height
+      content: "1024"
+  - - meta
+    - property: og:image:alt
+      content: 'A network of different Macs: UAParser.js reports macOS 10.15.7 from the user-agent and can reveal macOS 27 with withClientHints()'
+  - - meta
+    - name: twitter:card
+      content: summary_large_image
+  - - meta
+    - name: twitter:image
+      content: https://docs.uaparser.dev/images/detect-macos-10157.png
+---
+
 # How to Detect macOS > 10.15.7
 
 #### Reported macOS Version Is No Longer Reliable
@@ -22,6 +45,8 @@ Since rolling out its [user-agent reduction](https://www.chromium.org/updates/ua
 - macOS 26 (Tahoe)
 - macOS 27 (Golden Gate)
 :::
+
+![A network of different Macs: UAParser.js reports macOS 10.15.7 from the user-agent and can reveal macOS 27 with withClientHints()](/images/detect-macos-10157.webp)
 
 ## Detecting the Real macOS Version with UAParser.js
 
