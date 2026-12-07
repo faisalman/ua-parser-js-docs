@@ -10,21 +10,21 @@ Import these built-in extensions from `'ua-parser-js/extensions'`
 
 :::tip
 
-Follow [this guide](/intro/extending-regex.md#_2-write-your-own-extension) if you want to write your own extension
+Follow [this guide](/intro/extending-regex#2-write-your-own-extension) if you want to write your own extension
 
 :::
 
 ## List of Built-in Extensions:
 
-- [`CLIs`](clis.md)
-- [`Crawlers`](crawlers.md)
-- [`ExtraDevices`](extra-devices.md)
-- [`Emails`](emails.md)
-- [`Fetchers`](fetchers.md)
-- [`InApps`](inapps.md)
-- [`Libraries`](libraries.md)
-- [`MediaPlayers`](media-players.md)
-- [`Vehicles`](vehicles.md)
+- [`CLIs`](/api/submodules/extensions/clis)
+- [`Crawlers`](/api/submodules/extensions/crawlers)
+- [`ExtraDevices`](/api/submodules/extensions/extra-devices)
+- [`Emails`](/api/submodules/extensions/emails)
+- [`Fetchers`](/api/submodules/extensions/fetchers)
+- [`InApps`](/api/submodules/extensions/inapps)
+- [`Libraries`](/api/submodules/extensions/libraries)
+- [`MediaPlayers`](/api/submodules/extensions/media-players)
+- [`Vehicles`](/api/submodules/extensions/vehicles)
 
 :::tip
 `Bots` is a combination of `CLIs`, `Crawlers`, `Fetchers`, and `Libraries`, merged together while preserving the browser type.

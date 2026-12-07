@@ -32,7 +32,7 @@ console.log(device.model);          // N900
 ```
 
 :::tip
-[`UAParser()`](/api/main/overview.html#uaparser) is a shortcut for [`new UAParser().getResult()`](/api/main/overview.html#new-uaparser). If you prefer, you can create a `UAParser` instance manually:
+[`UAParser()`](/api/main/overview#uaparser) is a shortcut for [`new UAParser().getResult()`](/api/main/overview#new-uaparser). If you prefer, you can create a `UAParser` instance manually:
 
 ```js
 import { UAParser } from 'ua-parser-js';

@@ -8,14 +8,14 @@ description: "Overview of the ua-parser-js/enums submodule, listing the enums fo
 
 Import these enums from `'ua-parser-js/enums'`
 
-- [`BrowserName`](browser-name.md)
-- [`BrowserType`](browser-type.md)
-- [`CPUArch`](cpu-arch.md)
-- [`DeviceType`](device-type.md)
-- [`DeviceVendor`](device-vendor.md)
-- [`EngineName`](engine-name.md)
-- [`OSName`](os-name.md)
-- [`Extension`](extension.md)
+- [`BrowserName`](/api/submodules/enums/browser-name)
+- [`BrowserType`](/api/submodules/enums/browser-type)
+- [`CPUArch`](/api/submodules/enums/cpu-arch)
+- [`DeviceType`](/api/submodules/enums/device-type)
+- [`DeviceVendor`](/api/submodules/enums/device-vendor)
+- [`EngineName`](/api/submodules/enums/engine-name)
+- [`OSName`](/api/submodules/enums/os-name)
+- [`Extension`](/api/submodules/enums/extension)
 
 ## Code Example
 

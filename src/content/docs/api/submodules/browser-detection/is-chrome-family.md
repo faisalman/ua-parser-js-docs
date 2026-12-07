@@ -6,7 +6,7 @@ description: "Checks whether a parsed result or user-agent string belongs to a C
 <sup>*[`Browser-Detection Submodule`](/api/submodules/browser-detection/overview) > `isChromeFamily()`*</sup>
 
 
-Check whether browser is a Chrome-based browser (using [Blink engine](/info/engine/name.md))
+Check whether browser is a Chrome-based browser (using [Blink engine](/info/engine/name))
 
 ## Code Example
 
