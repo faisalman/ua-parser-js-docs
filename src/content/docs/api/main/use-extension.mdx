@@ -1,0 +1,52 @@
+---
+title: "useExtension(extensions: UAParserExt): UAParser"
+description: "Inserts custom regexes into a UAParser instance to extend its detection rules, and returns the instance for chaining."
+---
+
+import { Badge } from '@astrojs/starlight/components';
+
+<sup>*[`UAParser`](/api/main/overview) > `useExtension()`*</sup>
+
+<Badge text="Since v2.0.10" variant="tip" size="small" />
+
+
+Insert custom regexes to extend detection rules.
+
+:::note
+- [Extending UAParser.js Regular Expression](/intro/extending-regex)
+:::
+
+## Code Examples
+
+```js title="using-single-extension.js"
+import { UAParser } from 'ua-parser-js';
+import { CLIs } from 'ua-parser-js/extensions';
+
+const uap = new UAParser();
+uap.setUA('Mozilla/5.0 (Windows NT; Windows NT 10.0; de-DE) WindowsPowerShell/5.1.19041.5737');
+
+// before useExtension()
+console.log(uap.getBrowser().name); // undefined           
+
+// after useExtension()
+uap.useExtension(CLIs);
+console.log(uap.getBrowser().name); // PowerShell
+```
+
+```js title="using-multiple-extensions.js"
+import { UAParser } from 'ua-parser-js';
+import { CLIs, Emails } from 'ua-parser-js/extensions';
+
+const uap = new UAParser();
+
+// Pass multiple extensions as an array:
+uap.useExtension([CLIs, Emails]);
+
+console.log(uap.setUA('curl/7.38.0').getBrowser());
+// {name: "curl", version: "7.38.0", major: "7", type: "cli"}
+
+const thunderbird = 'Mozilla/5.0 (X11; Linux x86_64; rv:78.0) Gecko/20100101 Thunderbird/78.13.0';
+
+console.log(uap.setUA(thunderbird).getBrowser());
+// {name: "Thunderbird", version: "78.13.0", major: "78", type: "email"}
+```

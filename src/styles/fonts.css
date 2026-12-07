@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&family=Google+Sans+Code:wght@400;500;600;700&display=swap');
+
+:root {
+    --sl-font: 'Google Sans Code', 'Source Sans Pro', 'Helvetica Neue', Arial, Helvetica, sans-serif;
+    --sl-font-mono: 'Google Sans Code', 'Source Code Pro', 'Courier New', Courier, monospace;
+  }
+
+/* Purple home page */
+:root {
+    --uap-grad-from: #bd34fe;
+    --uap-grad-to: #41d1ff;
+}
+
+[data-has-hero] .hero h1 {
+    background: linear-gradient(120deg, var(--uap-grad-from) 30%, var(--uap-grad-to));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+[data-has-hero] .hero > img,
+[data-has-hero] .hero > .hero-html {
+    position: relative;
+    z-index: 1;
+}
+
+[data-has-hero] .hero {
+    position: relative;
+}
+
+[data-has-hero] .hero::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: min(70vw, 420px);
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: linear-gradient(-45deg, #bd34fe 50%, #47caff 50%);
+    filter: blur(72px);
+    opacity: 0.5;
+    z-index: 0;
+    pointer-events: none;
+}
+
+@media (min-width: 50rem) {
+    [data-has-hero] .hero::before {
+        left: 75%;
+        width: 420px;
+    }
+}
+
+
+/* Home page feature cards */
+[data-has-hero] .card-grid {
+    gap: 1rem;
+}
+
+@media (min-width: 64rem) {
+    [data-has-hero] .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+[data-has-hero] .card-grid .card {
+    padding: 1.5rem;
+    gap: 0.5rem;
+    border-radius: 12px;
+    background-color: var(--sl-color-gray-6);
+}
+
+[data-has-hero] .card-grid .card .title {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+[data-has-hero] .card-grid .card .body {
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--sl-color-gray-2);
+}
+
+
+/* One continuous dark purple background behind the top bar and the page */
+:root {
+    --uap-bg-gradient: linear-gradient(160deg, #2a1050 0%, #150a2b 45%, #0b0616 100%);
+}
+
+:root[data-theme='light'] {
+    --uap-bg-gradient: linear-gradient(160deg, #f1e4ff 0%, #f8f3ff 45%, #ffffff 100%);
+}
+
+:root {
+    --sl-color-bg: #0b0616;
+}
+
+:root[data-theme='light'] {
+    --sl-color-bg: #ffffff;
+}
+
+body {
+    background: var(--uap-bg-gradient) fixed;
+}
+
+.header {
+    background: transparent;
+}

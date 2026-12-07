@@ -1,4 +1,4 @@
-name: Deploy VitePress
+name: Deploy Starlight
 on:
   workflow_dispatch: {}
   push:
@@ -34,15 +34,15 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Build
-        run: npm run docs:build
+        run: npm run build
       - uses: actions/configure-pages@v2
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs/.vitepress/dist
+          path: dist
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
         if: ${{ github.ref == 'refs/heads/main' }}
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: docs/.vitepress/dist
+          publish_dir: dist
           destination_dir: docs

@@ -1,0 +1,193 @@
+THIRD-PARTY LOGO LICENSES
+=========================
+
+The PNG files in this directory are 256x256 renderings of logos obtained from
+Wikimedia Commons (https://commons.wikimedia.org) or Wikipedia. They are the property of
+their respective owners, are used only to identify the corresponding software,
+and are NOT covered by this repository's license. Files marked "Public domain"
+(or "PD") are ineligible for copyright (simple shapes/text) but may still be
+protected as trademarks. Resizing/padding is the only modification made.
+Source pages list the full author and license text; verify there before reuse.
+
+Format: <file(s)> <- <Commons file> | <license> | <author> | <source page>
+
+360.png
+  <- 360_Secure_Browser_Logo.jpg | PD | 360 Secure Browser | https://en.wikipedia.org/wiki/File:360_Secure_Browser_Logo.jpg
+alipay.png
+  <- Alipay logo (2024).svg | PD | Ant Group | https://en.wikipedia.org/wiki/File:Alipay_logo_(2024).svg
+aloha.png
+  <- Aloha Browser logo.svg | Public domain | Aloha Mobile Ltd. | https://commons.wikimedia.org/wiki/File:Aloha_Browser_logo.svg
+amaya.png
+  <- Amaya logo 65x50.png | CC BY-SA 3.0 | W3C and Inria | https://commons.wikimedia.org/wiki/File:Amaya_logo_65x50.png | http://creativecommons.org/licenses/by-sa/3.0/
+kindle.png
+  <- Amazon Kindle 2024.svg | Public domain | Amazon.com, Inc. | https://commons.wikimedia.org/wiki/File:Amazon_Kindle_2024.svg
+android.png
+  <- Android 2023 3D logo and wordmark.svg | CC BY 3.0 | Android | https://commons.wikimedia.org/wiki/File:Android_2023_3D_logo_and_wordmark.svg | https://creativecommons.org/licenses/by/3.0
+arora.png
+  <- Arora logo.svg | CC BY-SA 3.0 | Arora team | https://commons.wikimedia.org/wiki/File:Arora_logo.svg | http://creativecommons.org/licenses/by-sa/3.0/
+avg.png
+  <- AVG wordmark.png | Public domain | AVG Technologies | https://commons.wikimedia.org/wiki/File:AVG_wordmark.png
+avira.png
+  <- Avira Logo bis 02-2011.svg | Public domain | Avira Holding GmbH | https://commons.wikimedia.org/wiki/File:Avira_Logo_bis_02-2011.svg
+basilisk.png
+  <- Basilisk Web Browser Logo.png | CC BY-SA 4.0 | Moonchild Production, Pale Moon team | https://commons.wikimedia.org/wiki/File:Basilisk_Web_Browser_Logo.png | https://creativecommons.org/licenses/by-sa/4.0
+bing.png
+  <- Bing Fluent Logo Text.svg | Public domain | Microsoft | https://commons.wikimedia.org/wiki/File:Bing_Fluent_Logo_Text.svg
+brave.png
+  <- Brave logo.svg | MPL 2 | Brave software, Inc. | https://commons.wikimedia.org/wiki/File:Brave_logo.svg | https://www.mozilla.org/en-US/MPL/2.0/
+falkon.png, qupzilla.png
+  <- Breezeicons-apps-48-falkon.svg | LGPL | KDE | https://commons.wikimedia.org/wiki/File:Breezeicons-apps-48-falkon.svg | http://www.gnu.org/licenses/lgpl.html
+konqueror.png
+  <- Breezeicons-apps-48-konqueror.svg | LGPL | Copyright (C) 2014 Uri Herrera and others, KDE Visual Design Group; | https://commons.wikimedia.org/wiki/File:Breezeicons-apps-48-konqueror.svg | https://www.gnu.org/copyleft/lgpl.html
+camino.png
+  <- Camino icon.png | GPL | The Camino Project | https://commons.wikimedia.org/wiki/File:Camino_icon.png | http://www.gnu.org/licenses/gpl.html
+atlas.png
+  <- ChatGPT Atlas Logo.png | Public domain | ChatGPT | https://commons.wikimedia.org/wiki/File:ChatGPT_Atlas_Logo.png
+chromium.png
+  <- Chromium Logo.svg | Public domain | The Chromium Development Documentation Project [1] / "The Chromium Authors" as per the ope | https://commons.wikimedia.org/wiki/File:Chromium_Logo.svg
+coc-coc.png
+  <- Cốc Cốc banner.svg | Public domain | Cốc Cốc | https://commons.wikimedia.org/wiki/File:C%E1%BB%91c_C%E1%BB%91c_banner.svg
+daum.png
+  <- Daum logo (2025–2026).svg | Public domain | Daum (Kakao Corp.), Vectorization: Namoroka | https://commons.wikimedia.org/wiki/File:Daum_logo_(2025%E2%80%932026).svg
+dillo.png
+  <- Dillo-icon.png | GPLv3 | John Grantham | https://commons.wikimedia.org/wiki/File:Dillo-icon.png | http://www.gnu.org/licenses/gpl-3.0.html
+dolphin.png
+  <- Dolphin browser text icon.png | Public domain | Islam90 | https://commons.wikimedia.org/wiki/File:Dolphin_browser_text_icon.png
+dooble.png
+  <- Dooble Globe Logo.png | BSD | Alexis Megas | https://commons.wikimedia.org/wiki/File:Dooble_Globe_Logo.png | http://opensource.org/licenses/bsd-license.php
+duckduckgo.png
+  <- DuckDuckGo wordmark.svg | Public domain | DuckDuckGo | https://commons.wikimedia.org/wiki/File:DuckDuckGo_wordmark.svg
+ecosia.png
+  <- Ecosia logo.svg | MPL 2 | Ecosia | https://commons.wikimedia.org/wiki/File:Ecosia_logo.svg | https://www.mozilla.org/en-US/MPL/2.0/
+electron.png
+  <- Electron Software Framework Logo.svg | Public domain | GitHub | https://commons.wikimedia.org/wiki/File:Electron_Software_Framework_Logo.svg
+facebook.png
+  <- Facebook logo and wordmark.svg | Public domain | Meta Platforms | https://commons.wikimedia.org/wiki/File:Facebook_logo_and_wordmark.svg
+firefox-focus.png, klar.png
+  <- Firefox Focus 2021 Icon.png | MPL 2 | The Mozilla Foundation | https://commons.wikimedia.org/wiki/File:Firefox_Focus_2021_Icon.png | https://www.mozilla.org/en-US/MPL/2.0/
+fennec.png, mobile-firefox.png
+  <- Firefox logo, 2019.svg | MPL 2 | Mozilla Corporation | https://commons.wikimedia.org/wiki/File:Firefox_logo,_2019.svg | https://www.mozilla.org/en-US/MPL/2.0/
+firefox-reality.png
+  <- Firefox Reality Logo.png | CC BY-SA 4.0 | Mozilla | https://commons.wikimedia.org/wiki/File:Firefox_Reality_Logo.png | https://creativecommons.org/licenses/by-sa/4.0
+flock.png
+  <- Flock icon.jpg | GPLv2 | see source page | https://commons.wikimedia.org/wiki/File:Flock_icon.jpg | https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+epiphany.png
+  <- GNOME Web logo (2021-03).svg | GPLv3 | The GNOME Project | https://commons.wikimedia.org/wiki/File:GNOME_Web_logo_(2021-03).svg | http://www.gnu.org/licenses/gpl-3.0.html
+chrome.png, chrome-headless.png, chrome-webview.png, mobile-chrome.png
+  <- Google Chrome icon (September 2014).svg | Public domain | Google | https://commons.wikimedia.org/wiki/File:Google_Chrome_icon_(September_2014).svg
+lighthouse.png
+  <- Google Lighthouse logo.svg | Apache License 2.0 | Google | https://commons.wikimedia.org/wiki/File:Google_Lighthouse_logo.svg | http://www.apache.org/licenses/LICENSE-2.0
+gsa.png
+  <- Google Search 2026.svg | Public domain | Google | https://commons.wikimedia.org/wiki/File:Google_Search_2026.svg
+huawei.png
+  <- Huawei Browser.png | CC BY-SA 4.0 | Johananrohtencarrasco | https://commons.wikimedia.org/wiki/File:Huawei_Browser.png | https://creativecommons.org/licenses/by-sa/4.0
+icecat.png
+  <- Icecat1-300x300.svg | GPL | Hitflip | https://commons.wikimedia.org/wiki/File:Icecat1-300x300.svg | http://www.gnu.org/licenses/gpl.html
+iceape.png, iceweasel.png
+  <- Iceweasel icon.svg | MPL 1.1 | Ricardo Fernandez Fuentes, copyright 2006-2007 | https://commons.wikimedia.org/wiki/File:Iceweasel_icon.svg | https://www.mozilla.org/MPL/1.1/
+zalo.png
+  <- Icon of Zalo.svg | Public domain | VNG Corporation | https://commons.wikimedia.org/wiki/File:Icon_of_Zalo.svg
+instagram.png
+  <- Instagram logo 2016.svg | Public domain | Instagram | https://commons.wikimedia.org/wiki/File:Instagram_logo_2016.svg
+iemobile.png
+  <- Internet Explorer 10 start icon.svg | Public domain | Microsoft | https://commons.wikimedia.org/wiki/File:Internet_Explorer_10_start_icon.svg
+ie.png
+  <- Internet Explorer 10+11 logo.svg | Public domain | Microsoft | https://commons.wikimedia.org/wiki/File:Internet_Explorer_10%2B11_logo.svg
+iron.png
+  <- Iron logo.png | BSD | SRWare | https://commons.wikimedia.org/wiki/File:Iron_logo.png | http://opensource.org/licenses/bsd-license.php
+kakaostory.png
+  <- Kakao CI black.png | Public domain | Kakao Corp | https://commons.wikimedia.org/wiki/File:Kakao_CI_black.png
+kakaotalk.png
+  <- KakaoTalk logo.svg | Public domain | Kakao Corp. | https://commons.wikimedia.org/wiki/File:KakaoTalk_logo.svg
+klarna.png
+  <- Klarna Logo black.svg | Public domain | Klarna | https://commons.wikimedia.org/wiki/File:Klarna_Logo_black.svg
+k-meleon.png
+  <- KM-circle.png | GPL | Morgan "splif" Thomas | https://commons.wikimedia.org/wiki/File:KM-circle.png | http://www.gnu.org/licenses/gpl.html
+ladybird.png
+  <- Ladybird icon png.png | BSD | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ladybird_icon_png.png | http://opensource.org/licenses/bsd-license.php
+lenovo.png
+  <- Lenovo logo (2015 onwards) 2.svg | Public domain | Lenovo Group | https://commons.wikimedia.org/wiki/File:Lenovo_logo_(2015_onwards)_2.svg
+lg-browser.png
+  <- LG Electronics.svg | Public domain | LG Corp. | https://commons.wikimedia.org/wiki/File:LG_Electronics.svg
+librewolf.png
+  <- LibreWolf icon.svg | MPL 2 | LibreWolf Community | https://commons.wikimedia.org/wiki/File:LibreWolf_icon.svg | https://www.mozilla.org/en-US/MPL/2.0/
+line.png
+  <- LINE logo.svg | Public domain | LINE Corporation | https://commons.wikimedia.org/wiki/File:LINE_logo.svg
+linkedin.png
+  <- LinkedIn 2021.svg | Public domain | Microsoft | https://commons.wikimedia.org/wiki/File:LinkedIn_2021.svg
+links.png
+  <- Links web browser logo.png | GPL | Links project | https://commons.wikimedia.org/wiki/File:Links_web_browser_logo.png | http://www.gnu.org/licenses/gpl.html
+maxthon.png
+  <- Logo maxthon.png | CC BY-SA 4.0 | Lorenzo Vultaggio | https://commons.wikimedia.org/wiki/File:Logo_maxthon.png | https://creativecommons.org/licenses/by-sa/4.0
+twitter.png
+  <- Logo of Twitter.svg | Apache License 2.0 | Martin Grasser, per source | https://commons.wikimedia.org/wiki/File:Logo_of_Twitter.svg | http://www.apache.org/licenses/LICENSE-2.0
+qwant.png
+  <- Logo Qwant 2024.svg | Public domain | Qwant | https://commons.wikimedia.org/wiki/File:Logo_Qwant_2024.svg
+luakit.png
+  <- Luakit logo.png | CC BY-SA 4.0 | Mason Larobina | https://commons.wikimedia.org/wiki/File:Luakit_logo.png | https://creativecommons.org/licenses/by-sa/4.0
+lunascape.png
+  <- Lunascape browser logo 2015.jpg | Public domain | Lunascape | https://commons.wikimedia.org/wiki/File:Lunascape_browser_logo_2015.jpg
+maemo.png
+  <- Maemo logo color.svg | Public domain | maemo.org | https://commons.wikimedia.org/wiki/File:Maemo_logo_color.svg
+edge-webview.png, edge-webview2.png, edge.png
+  <- Microsoft Edge logo (2019).svg | MIT | Microsoft Corporation | https://commons.wikimedia.org/wiki/File:Microsoft_Edge_logo_(2019).svg | http://opensource.org/licenses/mit-license.php
+midori.png
+  <- Midori.svg | LGPL | Christian Dywan & Nancy Runge of the Midori project | https://commons.wikimedia.org/wiki/File:Midori.svg | http://www.gnu.org/licenses/lgpl.html
+firebird.png, firefox.png, phoenix.png
+  <- Mozilla Firefox 3.5 logo.png | MPL 1.1 | Mozilla Foundation | https://commons.wikimedia.org/wiki/File:Mozilla_Firefox_3.5_logo.png | https://www.mozilla.org/MPL/1.1/
+mozilla.png
+  <- Mozilla logo (2017–2024).svg | Public domain | Mozilla / johnson banks / Typotheque | https://commons.wikimedia.org/wiki/File:Mozilla_logo_(2017%E2%80%932024).svg
+naver.png
+  <- Naver Logotype.svg | Public domain | Naver corporation | https://commons.wikimedia.org/wiki/File:Naver_Logotype.svg
+netscape.png
+  <- Netscape logo.svg | Public domain | Netscape Corporation | https://commons.wikimedia.org/wiki/File:Netscape_logo.svg
+netsurf.png
+  <- NetSurf-logo.svg | MIT | The NetSurf Developers | https://commons.wikimedia.org/wiki/File:NetSurf-logo.svg | http://opensource.org/licenses/mit-license.php
+chatgpt.png
+  <- OpenAI logo 2025 (symbol).svg | Public domain | OpenAI | https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg
+opera-mobi.png, opera-tablet.png, opera-touch.png
+  <- Opera 2015 icon.svg | Public domain | Opera | https://commons.wikimedia.org/wiki/File:Opera_2015_icon.svg
+opera-gx.png, opera-neon.png, opera.png
+  <- Opera 2026 icon.svg | Public domain | Opera | https://commons.wikimedia.org/wiki/File:Opera_2026_icon.svg
+opera-mini.png
+  <- Opera Mini 2015 logo.svg | Public domain | Opera | https://commons.wikimedia.org/wiki/File:Opera_Mini_2015_logo.svg
+otter.png
+  <- Otter Browser Logo.svg | GPLv3 | Walerian Walawski | https://commons.wikimedia.org/wiki/File:Otter_Browser_Logo.svg | http://www.gnu.org/licenses/gpl-3.0.html
+phantomjs.png
+  <- Phantomjs-logo.png | BSD | PhantomJS Project contributors | https://commons.wikimedia.org/wiki/File:Phantomjs-logo.png | http://opensource.org/licenses/bsd-license.php
+rekonq.png
+  <- Rekonq-0.3.svg | CC BY-SA 3.0 | Lionel Chauvin & Andrea Diamantini | https://commons.wikimedia.org/wiki/File:Rekonq-0.3.svg | https://creativecommons.org/licenses/by-sa/3.0
+avast.png
+  <- SafeZone.png | Public domain | Avast Software s.r.o. | https://commons.wikimedia.org/wiki/File:SafeZone.png
+samsung-internet.png
+  <- Samsung Internet logo (2016–2017).svg | Public domain | Samsung | https://commons.wikimedia.org/wiki/File:Samsung_Internet_logo_(2016%E2%80%932017).svg
+seamonkey.png
+  <- SeaMonkey.svg | MPL 1.1 | Mozilla. | https://commons.wikimedia.org/wiki/File:SeaMonkey.svg | https://www.mozilla.org/MPL/1.1/
+silk.png
+  <- Silk logo.png | CC BY-SA 4.0 | Nimix007 | https://commons.wikimedia.org/wiki/File:Silk_logo.png | https://creativecommons.org/licenses/by-sa/4.0
+skyfire.png
+  <- Skyfire Logo.png | CC0 | Drs650 | https://commons.wikimedia.org/wiki/File:Skyfire_Logo.png | http://creativecommons.org/publicdomain/zero/1.0/deed.en
+sogou-explorer.png, sogou-mobile.png
+  <- Sogou logo.png | Public domain | Sogou | https://commons.wikimedia.org/wiki/File:Sogou_logo.png
+steam.png
+  <- Steam 2016 logo black.svg | Public domain | DemonDays64, modification of Valve Corporation file | https://commons.wikimedia.org/wiki/File:Steam_2016_logo_black.svg
+surf.png
+  <- Surf (web browser) logo.svg | MIT | The surf team | https://commons.wikimedia.org/wiki/File:Surf_(web_browser)_logo.svg | http://opensource.org/licenses/mit-license.php
+tesla.png
+  <- Tesla, Inc. - Logo (black script version).svg | Public domain | FDRMRZUSA | https://commons.wikimedia.org/wiki/File:Tesla,_Inc._-_Logo_(black_script_version).svg
+tiktok.png
+  <- Tiktok logo text.svg | Public domain | ByteDance | https://commons.wikimedia.org/wiki/File:Tiktok_logo_text.svg
+tizen.png
+  <- Tizen logo and wordmark.png | CC BY-SA 3.0 | Linux Foundation | https://commons.wikimedia.org/wiki/File:Tizen_logo_and_wordmark.png | https://creativecommons.org/licenses/by-sa/3.0
+uc.png
+  <- Uc web.png | CC BY-SA 4.0 | Ink2014 | https://commons.wikimedia.org/wiki/File:Uc_web.png | https://creativecommons.org/licenses/by-sa/4.0
+vivaldi.png
+  <- Vivaldi logo dark.png | CC BY 4.0 | Vivaldi Technologies | https://commons.wikimedia.org/wiki/File:Vivaldi_logo_dark.png | https://creativecommons.org/licenses/by/4.0
+vivo.png
+  <- Vivo (China) logo.svg | Public domain | Vivo Mobile Communication Co., Ltd. (China) | https://commons.wikimedia.org/wiki/File:Vivo_(China)_logo.svg
+waterfox.png
+  <- Waterfox logo in 2023.png | MPL 2 | Waterfox Limited | https://commons.wikimedia.org/wiki/File:Waterfox_logo_in_2023.png | https://www.mozilla.org/en-US/MPL/2.0/
+wechat.png
+  <- WeChat Logo.png | Public domain | Tencent | https://commons.wikimedia.org/wiki/File:WeChat_Logo.png
+yandex.png
+  <- Yandex.Browser icon.svg | CC BY-SA 4.0 | Yandex | https://commons.wikimedia.org/wiki/File:Yandex.Browser_icon.svg | https://creativecommons.org/licenses/by-sa/4.0
