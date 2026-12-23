@@ -8,15 +8,20 @@ description: "Lists all BrowserName enum constants, such as CHROME, EDGE, BRAVE,
 
 ```csv
 115, 2345, 360, ALIPAY, ALOHA, AMAYA, ANDROID, ARORA, ATLAS, AVANT, AVAST, 
-AVG, AVIRA, BAIDU, BASILISK, BING, BLAZER, BOLT, BOWSER, BRAVE, CAMINO, 
-CHIMERA, CHROME, CHROME_HEADLESS, CHROME_MOBILE, CHROME_WEBVIEW, CHROMIUM, 
+AVG, AVIRA, BAIDU, BASILISK, BERTINA, BING, BLAZER, BOLT, BOWSER, BRAVE, 
+CAMINO, CHATGPT, CHIMERA, CHROME, CHROME_HEADLESS, CHROME_MOBILE, 
+CHROME_WEBVIEW, CHROMIUM, 
 COBALT, COC_COC, CONKEROR, DAUM, DILLO, DOLPHIN, DOOBLE, DORIS, DRAGON, 
-DUCKDUCKGO, ECOSIA, EDGE, EDGE_WEBVIEW, EDGE_WEBVIEW2, EPIPHANY, FACEBOOK, 
+DUCKDUCKGO, ECOSIA, EDGE, EDGE_WEBVIEW, EDGE_WEBVIEW2, ELECTRON, EPIPHANY, 
+FACEBOOK, 
 FALKON, FIREBIRD, FIREFOX, FIREFOX_FOCUS, FIREFOX_MOBILE, FIREFOX_REALITY, 
-FENNEC, FLOCK, FLOW, GO, GOOGLE_SEARCH, HELIO, HEYTAP, HIBROWSER, HONOR, 
-HUAWEI, ICAB, ICE, ICEAPE, ICECAT, ICEDRAGON, ICEWEASEL, IE, INSTAGRAM, 
-IRIDIUM, IRON, JASMINE, KONQUEROR, KAKAO, KHTML, K_MELEON, KLAR, KLARNA, 
-KINDLE, LENOVO, LADYBIRD, LG, LIBREWOLF, LIEBAO, LIGHTHOUSE, LINE, 
+FENNEC, FLOCK, FLOW, GO, GOOGLE_SEARCH, HELIO, HEYTAP, HIBROWSER, 
+HUAWEI, ICAB, ICE, ICEAPE, ICECAT, ICEDRAGON, ICEWEASEL, IE, IE_MOBILE, 
+INSTAGRAM, 
+IRIDIUM, IRON, JASMINE, KONQUEROR, KAKAO, KAKAO_STORY, KHTML, K_MELEON, 
+KLAR, KLARNA, 
+KINDLE, LENOVO, LADYBIRD, LG, LIBREWOLF, LIEBAO, LIGHTHOUSE, LIGHTPANDA, 
+LINE, 
 LINKEDIN, LINKS, LUAKIT, LUNASCAPE, LYNX, MAEMO, MAXTHON, MIDORI, MINIMO, 
 MIUI, MOZILLA, MOSAIC, NAVER, NETFRONT, NETSCAPE, NETSURF, NOKIA, NORTON, 
 OBIGO, OCULUS, OMNIWEB, OPERA, OPERA_COAST, OPERA_GX, OPERA_MINI, 
@@ -26,7 +31,7 @@ QUPZILLA, QUTEBROWSER, QWANT, REKONQ, ROCKMELT, SAFARI, SAFARI_MOBILE,
 SAILFISH, SAMSUNG, SEAMONKEY, SILK, SKYFIRE, SLEIPNIR, SLIMBOAT, 
 SLIMBROWSER, SLIMJET, SNAPCHAT, SOGOU_EXPLORER, SOGOU_MOBILE, STEAM, SURF, 
 SWIFTFOX, TESLA, TIKTOK, TIZEN, TWITTER, UC, UP, VIVALDI, VIVO, W3M, 
-WATERFOX, WEBKIT, WECHAT, WEIBO, WHALE, WOLVIC, YANDEX, ZALO
+WATERFOX, WEBKIT, WECHAT, WEIBO, WHALE, WHATSAPP, WOLVIC, YANDEX, ZALO
 ```
 :::note
 See list of possible browser name [here](/info/browser/name).
@@ -49,14 +54,16 @@ See list of possible browser name [here](/info/browser/name).
 | `BrowserName.AVAST` | `"Avast Secure Browser"` |
 | `BrowserName.AVG` | `"AVG Secure Browser"` |
 | `BrowserName.AVIRA` | `"Avira Secure Browser"` |
-| `BrowserName.BAIDU` | `"Baidu Browser"` |
+| `BrowserName.BAIDU` | `"Baidu"` |
 | `BrowserName.BASILISK` | `"Basilisk"` |
+| `BrowserName.BERTINA` | `"Bertina"` |
 | `BrowserName.BING` | `"Bing"` |
 | `BrowserName.BLAZER` | `"Blazer"` |
 | `BrowserName.BOLT` | `"Bolt"` |
 | `BrowserName.BOWSER` | `"Bowser"` |
 | `BrowserName.BRAVE` | `"Brave"` |
 | `BrowserName.CAMINO` | `"Camino"` |
+| `BrowserName.CHATGPT` | `"ChatGPT"` |
 | `BrowserName.CHIMERA` | `"Chimera"` |
 | `BrowserName.CHROME` | `"Chrome"` |
 | `BrowserName.CHROME_HEADLESS` | `"Chrome Headless"` |
@@ -77,6 +84,7 @@ See list of possible browser name [here](/info/browser/name).
 | `BrowserName.EDGE` | `"Edge"` |
 | `BrowserName.EDGE_WEBVIEW` | `"Edge WebView"` |
 | `BrowserName.EDGE_WEBVIEW2` | `"Edge WebView2"` |
+| `BrowserName.ELECTRON` | `"Electron"` |
 | `BrowserName.EPIPHANY` | `"Epiphany"` |
 | `BrowserName.FACEBOOK` | `"Facebook"` |
 | `BrowserName.FALKON` | `"Falkon"` |
@@ -93,7 +101,6 @@ See list of possible browser name [here](/info/browser/name).
 | `BrowserName.HELIO` | `"Helio"` |
 | `BrowserName.HEYTAP` | `"HeyTap"` |
 | `BrowserName.HIBROWSER` | `"HiBrowser"` |
-| `BrowserName.HONOR` | `"Honor"` |
 | `BrowserName.HUAWEI` | `"Huawei Browser"` |
 | `BrowserName.ICAB` | `"iCab"` |
 | `BrowserName.ICE` | `"ICE Browser"` |
@@ -102,12 +109,14 @@ See list of possible browser name [here](/info/browser/name).
 | `BrowserName.ICEDRAGON` | `"IceDragon"` |
 | `BrowserName.ICEWEASEL` | `"IceWeasel"` |
 | `BrowserName.IE` | `"IE"` |
+| `BrowserName.IE_MOBILE` | `"IEMobile"` |
 | `BrowserName.INSTAGRAM` | `"Instagram"` |
 | `BrowserName.IRIDIUM` | `"Iridium"` |
 | `BrowserName.IRON` | `"Iron"` |
 | `BrowserName.JASMINE` | `"Jasmine"` |
 | `BrowserName.KONQUEROR` | `"Konqueror"` |
 | `BrowserName.KAKAO` | `"KakaoTalk"` |
+| `BrowserName.KAKAO_STORY` | `"KAKAOSTORY"` |
 | `BrowserName.KHTML` | `"KHTML"` |
 | `BrowserName.K_MELEON` | `"K-Meleon"` |
 | `BrowserName.KLAR` | `"Klar"` |
@@ -119,6 +128,7 @@ See list of possible browser name [here](/info/browser/name).
 | `BrowserName.LIBREWOLF` | `"LibreWolf"` |
 | `BrowserName.LIEBAO` | `"LBBROWSER"` |
 | `BrowserName.LIGHTHOUSE` | `"Lighthouse"` |
+| `BrowserName.LIGHTPANDA` | `"Lightpanda"` |
 | `BrowserName.LINE` | `"Line"` |
 | `BrowserName.LINKEDIN` | `"LinkedIn"` |
 | `BrowserName.LINKS` | `"Links"` |
@@ -196,6 +206,7 @@ See list of possible browser name [here](/info/browser/name).
 | `BrowserName.WECHAT` | `"WeChat"` |
 | `BrowserName.WEIBO` | `"Weibo"` |
 | `BrowserName.WHALE` | `"Whale"` |
+| `BrowserName.WHATSAPP` | `"WhatsApp"` |
 | `BrowserName.WOLVIC` | `"Wolvic"` |
 | `BrowserName.YANDEX` | `"Yandex"` |
 | `BrowserName.ZALO` | `"Zalo"` |

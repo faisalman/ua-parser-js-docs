@@ -19,6 +19,7 @@ description: "List of rendering engine names detected by UAParser.js, such as Bl
 | `iCab` | A browser engine used in the iCab web browser for macOS and iOS. | iCab |
 | `KHTML` | An open-source browser engine used in the KDE project's Konqueror web browser. | Konqueror |
 | `LibWeb` | An open-source browser engine for the SerenityOS operating system. | Ladybird |
+| `Lightpanda` | A lightweight headless browser engine built for automation and AI agents. | Lightpanda |
 | `Links` | A text-based browser engine used in the Links web browser. | Links |
 | `Lynx` | One of the oldest text-based web browser engines. | Lynx |
 | `NetFront` | An embedded browser engine commonly used in mobile and handheld devices. | NetFront |

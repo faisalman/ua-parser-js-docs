@@ -9,7 +9,7 @@ description: "Lists all DeviceVendor enum constants, such as APPLE, ASUS, GOOGLE
 ```csv
 ACER, ADVAN, ALCATEL, AMAZON, ANBERNIC, APPLE, ARCHOS, ASUS, ATT, BENQ, 
 BLACKBERRY, BLACKVIEW, BLU, CAT, COOLPAD, CUBOT, DELL, ENERGIZER, 
-ESSENTIAL, FACEBOOK, FAIRPHONE, GEEKSPHONE, GENERIC, GOOGLE, HISENSE, HMD, 
+ESSENTIAL, FACEBOOK, FAIRPHONE, GEEKSPHONE, GENERIC, GOOGLE, HISENSE, HMD, HONOR, 
 HP, HTC, HUAWEI, IMO, INFINIX, ITEL, JOLLA, KOBO, LAVA, LENOVO, LG, 
 LOGITECH, MEIZU, MICROMAX, MICROSOFT, MOTOROLA, NEXIAN, NINTENDO, NOKIA, 
 NOTHING, NVIDIA, ONEPLUS, OPPO, OUYA, PALM, PANASONIC, PEBBLE, PHILIPS, 
@@ -51,6 +51,7 @@ See list of possible device vendor [here](/info/device/vendor).
 | `DeviceVendor.GOOGLE` | `"Google"` |
 | `DeviceVendor.HISENSE` | `"Hisense"` |
 | `DeviceVendor.HMD` | `"HMD"` |
+| `DeviceVendor.HONOR` | `"Honor"` |
 | `DeviceVendor.HP` | `"HP"` |
 | `DeviceVendor.HTC` | `"HTC"` |
 | `DeviceVendor.HUAWEI` | `"Huawei"` |

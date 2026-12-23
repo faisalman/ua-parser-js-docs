@@ -3,6 +3,28 @@ title: UAParser.js Changelog
 description: "Release history of UAParser.js listing new features, detection improvements, added devices, browsers, crawlers, and security fixes per version."
 ---
 
+## Version 2.0.11
+
+- Fix ReDoS vulnerability in Naver InApp browser & Archos device detection regex
+- Fix `Mobile Chrome` mistakenly detected as desktop `Chrome` when using `withClientHints()`
+- Fix `TypeError` when Client Hints headers are represented as array
+- Add new browser & engine: Lightpanda
+- Add new browser: Bertina, ChatGPT (desktop app), WhatsApp (in-app browser for iOS & Android)
+- Add new OS: SteamOS
+- Improve browser detection: UCBrowser 15 on Android
+- Improve device detection: OPPO PF-series, Steam Deck, Sony Xperia 5 IV, Blackview A200 Pro
+- Enums changes:
+    - `BrowserName.BAIDU` value changed from `"Baidu Browser"` to `"Baidu"`
+    - `BrowserName.HONOR` moved to `DeviceVendor.HONOR`
+    - Add `BrowserName`: BERTINA, CHATGPT, ELECTRON, IE_MOBILE, KAKAO_STORY, LIGHTPANDA, WHATSAPP
+    - Rename `Extension.BrowserName.Fetcher.ONCRAWL_ROGERBOT` to `MOZ_ROGERBOT` and `ZOOMINFO_BOT` to `ZOOM_BOT`
+- `extensions` submodule:
+    - Add new crawler: BorderxBot, Cloudflare Crawler, FishBot, KimiBot, Kimi-SearchBot, LinerBot, Mediapartners-Google, QualifiedBot, StartpagePrivateImageProxy
+    - Add new fetcher: Kimi-User, WARDBot
+    - Add new inapp: ChatGPT
+- `bot-detection` submodule:
+    - Detect KimiBot as AI crawler
+
 ## Version 2.0.10
 
 - Fix ReDoS vulnerability by limiting Client Hints input length (GHSA-9h5v-pfqq-x599)

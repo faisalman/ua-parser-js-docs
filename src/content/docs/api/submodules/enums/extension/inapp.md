@@ -7,7 +7,7 @@ description: "Lists Extension.BrowserName.InApp enum constants for in-app browse
 
 
 ```csv
-DISCORD, EVERNOTE, FIGMA, FLIPBOARD, MATTERMOST, TEAMS, NOTION, POSTMAN, 
+CHATGPT, DISCORD, EVERNOTE, FIGMA, FLIPBOARD, MATTERMOST, TEAMS, NOTION, POSTMAN, 
 RAMBOX, ROCKETCHAT, SLACK, TIKTOK_LITE, VSCODE, YAHOO_JAPAN
 ```
 :::tip
@@ -21,6 +21,7 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 
 | Enum | Value |
 |-|-|
+| `Extension.BrowserName.InApp.CHATGPT` | `"ChatGPT"` |
 | `Extension.BrowserName.InApp.DISCORD` | `"Discord"` |
 | `Extension.BrowserName.InApp.EVERNOTE` | `"Evernote"` |
 | `Extension.BrowserName.InApp.FIGMA` | `"Figma"` |

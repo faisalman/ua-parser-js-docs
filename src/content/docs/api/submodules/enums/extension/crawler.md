@@ -15,29 +15,29 @@ ATLASSIAN_BOT, AUDISTO_CRAWLER, AWARIO_BOT, AWARIO_SMARTBOT,
 AWARIO_RSSBOT, BAIDU_ADS, BAIDU_SPIDER, BAIDU_SPIDER_ADS, 
 BAIDU_SPIDER_CPRO, BAIDU_SPIDER_FAVO, BAIDU_SPIDER_IMAGE, 
 BAIDU_SPIDER_NEWS, BAIDU_SPIDER_RENDER, BAIDU_SPIDER_VIDEO, BLEX_BOT, 
-BOTIFY, BRAVE_BOT, BRIGHTEDGE_CRAWLER, BYTEDANCE_BYTESPIDER, 
-BYTEDANCE_TIKTOKSPIDER, CLOUDFLARE_AUTORAG, COMMON_CRAWL_CCBOT, 
+BORDERX_BOT, BOTIFY, BRAVE_BOT, BRIGHTEDGE_CRAWLER, BYTEDANCE_BYTESPIDER, 
+BYTEDANCE_TIKTOKSPIDER, CLOUDFLARE_AUTORAG, CLOUDFLARE_CRAWLER, COMMON_CRAWL_CCBOT, 
 COCCOC_BOT_WEB, COCCOC_BOT_IMAGE, COHERE_TRAINING_DATA_CRAWLER, 
 COMSCORE_PROXIMIC, COTOYOGI, COVEO_BOT, CRITEO_BOT, DATAFORSEO_BOT, DAUM, 
 DAUM_DAUMOA, DAUM_DAUMOA_IMAGE, DEEPSEEK_BOT, DIFFBOT, DUCKDUCKGO_BOT, 
 DUCKDUCKGO_FAVICONS_BOT, ELASTIC, ELASTIC_SWIFTYPE_BOT, EXALEAD_EXABOT, 
-FIRECRAWL_AGENT, FREESPOKE, GOOGLE_ADSBOT, GOOGLE_ADSBOT_MOBILE, 
+FIRECRAWL_AGENT, FISH_BOT, FREESPOKE, GOOGLE_ADSBOT, GOOGLE_ADSBOT_MOBILE, 
 GOOGLE_ADSENSE, GOOGLE_APIS, GOOGLE_BOT, GOOGLE_BOT_IMAGE, GOOGLE_BOT_NEWS, 
 GOOGLE_BOT_VIDEO, GOOGLE_CLOUDVERTEXBOT, GOOGLE_EXTENDED, 
-GOOGLE_INSPECTIONTOOL, GOOGLE_NOTEBOOKLM, GOOGLE_OTHER, GOOGLE_OTHER_IMAGE, 
+GOOGLE_INSPECTIONTOOL, GOOGLE_MEDIAPARTNERS, GOOGLE_NOTEBOOKLM, GOOGLE_OTHER, GOOGLE_OTHER_IMAGE, 
 GOOGLE_OTHER_VIDEO, GOOGLE_SAFETY, GOOGLE_STOREBOT, HEADLINE, 
 HIVE_IMAGESIFTBOT, HUBSPOT_CRAWLER, HUAWEI_PANGUBOT, HUAWEI_PETALBOT, 
 HUGGINGFACE_BOT, HUNTER_VELENPUBLICWEBCRAWLER, IA_ARCHIVER, IASK_BOT, 
-KAGI_BOT, KANGAROO_BOT, LINE_SPIDER, LINKEDIN_BOT, MAGPIE_CRAWLER, 
+KAGI_BOT, KANGAROO_BOT, LINE_SPIDER, LINER_BOT, LINKEDIN_BOT, MAGPIE_CRAWLER, 
 MARGINALIA, META_EXTERNALADS, META_EXTERNALAGENT, META_FACEBOOKBOT, 
 META_FACEBOOKCATALOG, META_FACEBOOKEXTERNALHIT, META_WEBINDEXER, 
 MAJESTIC_MJ12BOT, MICROSOFT_BINGBOT, MICROSOFT_MSNBOT, MICROSOFT_ADIDXBOT, 
-MOJEEK_BOT, MOZ_DOTBOT, ONCRAWL, ONESPOT_SCRAPERBOT, OPENAI_GPTBOT, 
-OPENAI_SEARCH_BOT, PERPLEXITY_BOT, QIHOO_360_SPIDER, QWANT_BOT, 
+MOJEEK_BOT, MOONSHOT_KIMIBOT, MOONSHOT_KIMI_SEARCHBOT, MOZ_DOTBOT, ONCRAWL, ONESPOT_SCRAPERBOT, OPENAI_GPTBOT, 
+OPENAI_SEARCH_BOT, PERPLEXITY_BOT, QIHOO_360_SPIDER, QUALIFIED_BOT, QWANT_BOT, 
 QWANT_BOT_NEWS, REPLICATE_BOT, RUNPOD_BOT, SB_INTUITIONS_BOT, SEEKPORT_BOT, 
 SEMRUSH_BOT, SEMRUSH_BOT_BACKLINK, SEMRUSH_BOT_CONTENTSHAKE, 
 SEMRUSH_BOT_SEO_CHECKER, SEMRUSH_BOT_SWA, SEZNAM_BOT, SITEIMPROVE, 
-SOGOU_PIC_SPIDER, SOGOU_WEB_SPIDER, STARTPAGE, SURLY_BOT, TIMPI_BOT, 
+SOGOU_PIC_SPIDER, SOGOU_WEB_SPIDER, STARTPAGE, STARTPAGE_PRIVATEIMAGEPROXY, SURLY_BOT, TIMPI_BOT, 
 TOGETHER_BOT, TURNITIN_BOT, TWIN_AGENT, VERCEL_V0BOT, WEBZIO, 
 WEBZIO_EXTENDED, WEBZIO_OMGILI, WEBZIO_OMGILI_BOT, XAI_BOT, YACY_BOT, 
 YAHOO_JAPAN, YAHOO_SLURP, YANDEX_ACCESSIBILITY_BOT, YANDEX_ADDITIONAL_BOT, 
@@ -91,12 +91,14 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Crawler.BAIDU_SPIDER_RENDER` | `"Baiduspider-render"` |
 | `Extension.BrowserName.Crawler.BAIDU_SPIDER_VIDEO` | `"Baiduspider-video"` |
 | `Extension.BrowserName.Crawler.BLEX_BOT` | `"BLEXBot"` |
+| `Extension.BrowserName.Crawler.BORDERX_BOT` | `"BorderxBot"` |
 | `Extension.BrowserName.Crawler.BOTIFY` | `"botify"` |
 | `Extension.BrowserName.Crawler.BRAVE_BOT` | `"Bravebot"` |
 | `Extension.BrowserName.Crawler.BRIGHTEDGE_CRAWLER` | `"BrightEdge Crawler"` |
 | `Extension.BrowserName.Crawler.BYTEDANCE_BYTESPIDER` | `"Bytespider"` |
 | `Extension.BrowserName.Crawler.BYTEDANCE_TIKTOKSPIDER` | `"TikTokSpider"` |
 | `Extension.BrowserName.Crawler.CLOUDFLARE_AUTORAG` | `"Cloudflare-AutoRAG"` |
+| `Extension.BrowserName.Crawler.CLOUDFLARE_CRAWLER` | `"CloudflareBrowserRenderingCrawler"` |
 | `Extension.BrowserName.Crawler.COMMON_CRAWL_CCBOT` | `"CCBot"` |
 | `Extension.BrowserName.Crawler.COCCOC_BOT_WEB` | `"coccocbot-web"` |
 | `Extension.BrowserName.Crawler.COCCOC_BOT_IMAGE` | `"coccocbot-image"` |
@@ -117,6 +119,7 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Crawler.ELASTIC_SWIFTYPE_BOT` | `"Swiftbot"` |
 | `Extension.BrowserName.Crawler.EXALEAD_EXABOT` | `"Exabot"` |
 | `Extension.BrowserName.Crawler.FIRECRAWL_AGENT` | `"FirecrawlAgent"` |
+| `Extension.BrowserName.Crawler.FISH_BOT` | `"FishBot"` |
 | `Extension.BrowserName.Crawler.FREESPOKE` | `"Freespoke"` |
 | `Extension.BrowserName.Crawler.GOOGLE_ADSBOT` | `"AdsBot-Google"` |
 | `Extension.BrowserName.Crawler.GOOGLE_ADSBOT_MOBILE` | `"Adsbot-Google-Mobile"` |
@@ -129,6 +132,7 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Crawler.GOOGLE_CLOUDVERTEXBOT` | `"Google-CloudVertexBot"` |
 | `Extension.BrowserName.Crawler.GOOGLE_EXTENDED` | `"Google-Extended"` |
 | `Extension.BrowserName.Crawler.GOOGLE_INSPECTIONTOOL` | `"Google-InspectionTool"` |
+| `Extension.BrowserName.Crawler.GOOGLE_MEDIAPARTNERS` | `"Mediapartners-Google"` |
 | `Extension.BrowserName.Crawler.GOOGLE_NOTEBOOKLM` | `"Google-NotebookLM"` |
 | `Extension.BrowserName.Crawler.GOOGLE_OTHER` | `"GoogleOther"` |
 | `Extension.BrowserName.Crawler.GOOGLE_OTHER_IMAGE` | `"GoogleOther-Image"` |
@@ -147,6 +151,7 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Crawler.KAGI_BOT` | `"Kagibot"` |
 | `Extension.BrowserName.Crawler.KANGAROO_BOT` | `"Kangaroo Bot"` |
 | `Extension.BrowserName.Crawler.LINE_SPIDER` | `"Linespider"` |
+| `Extension.BrowserName.Crawler.LINER_BOT` | `"LinerBot"` |
 | `Extension.BrowserName.Crawler.LINKEDIN_BOT` | `"LinkedInBot"` |
 | `Extension.BrowserName.Crawler.MAGPIE_CRAWLER` | `"magpie-crawler"` |
 | `Extension.BrowserName.Crawler.MARGINALIA` | `"marginalia"` |
@@ -161,6 +166,8 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Crawler.MICROSOFT_MSNBOT` | `"msnbot"` |
 | `Extension.BrowserName.Crawler.MICROSOFT_ADIDXBOT` | `"adidxbot"` |
 | `Extension.BrowserName.Crawler.MOJEEK_BOT` | `"MojeekBot"` |
+| `Extension.BrowserName.Crawler.MOONSHOT_KIMIBOT` | `"KimiBot"` |
+| `Extension.BrowserName.Crawler.MOONSHOT_KIMI_SEARCHBOT` | `"Kimi-SearchBot"` |
 | `Extension.BrowserName.Crawler.MOZ_DOTBOT` | `"DotBot"` |
 | `Extension.BrowserName.Crawler.ONCRAWL` | `"OnCrawl"` |
 | `Extension.BrowserName.Crawler.ONESPOT_SCRAPERBOT` | `"Onespot-ScraperBot"` |
@@ -168,6 +175,7 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Crawler.OPENAI_SEARCH_BOT` | `"OAI-SearchBot"` |
 | `Extension.BrowserName.Crawler.PERPLEXITY_BOT` | `"PerplexityBot"` |
 | `Extension.BrowserName.Crawler.QIHOO_360_SPIDER` | `"360Spider"` |
+| `Extension.BrowserName.Crawler.QUALIFIED_BOT` | `"QualifiedBot"` |
 | `Extension.BrowserName.Crawler.QWANT_BOT` | `"Qwantbot"` |
 | `Extension.BrowserName.Crawler.QWANT_BOT_NEWS` | `"Qwantbot-news"` |
 | `Extension.BrowserName.Crawler.REPLICATE_BOT` | `"Replicate-Bot"` |
@@ -184,6 +192,7 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Crawler.SOGOU_PIC_SPIDER` | `"Sogou Pic Spider"` |
 | `Extension.BrowserName.Crawler.SOGOU_WEB_SPIDER` | `"Sogou web spider"` |
 | `Extension.BrowserName.Crawler.STARTPAGE` | `"Startpage"` |
+| `Extension.BrowserName.Crawler.STARTPAGE_PRIVATEIMAGEPROXY` | `"StartpagePrivateImageProxy"` |
 | `Extension.BrowserName.Crawler.SURLY_BOT` | `"SurdotlyBot"` |
 | `Extension.BrowserName.Crawler.TIMPI_BOT` | `"Timpibot"` |
 | `Extension.BrowserName.Crawler.TOGETHER_BOT` | `"Together-Bot"` |

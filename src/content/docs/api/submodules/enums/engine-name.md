@@ -8,7 +8,7 @@ description: "Lists all EngineName enum constants, such as BLINK, GECKO, WEBKIT,
 
 ```csv
 AMAYA, ARKWEB, BLINK, DILLO, EDGEHTML, FLOW, GECKO, GOANNA, ICAB, KHTML, 
-LIBWEB, LINKS, LYNX, NETFRONT, NETSURF, PRESTO, SERVO, TASMAN, TRIDENT, 
+LIBWEB, LIGHTPANDA, LINKS, LYNX, NETFRONT, NETSURF, PRESTO, SERVO, TASMAN, TRIDENT, 
 W3M, WEBKIT
 ```
 :::note
@@ -30,6 +30,7 @@ See list of possible engine name [here](/info/engine/name).
 | `EngineName.ICAB` | `"iCab"` |
 | `EngineName.KHTML` | `"KHTML"` |
 | `EngineName.LIBWEB` | `"LibWeb"` |
+| `EngineName.LIGHTPANDA` | `"Lightpanda"` |
 | `EngineName.LINKS` | `"Links"` |
 | `EngineName.LYNX` | `"Lynx"` |
 | `EngineName.NETFRONT` | `"NetFront"` |

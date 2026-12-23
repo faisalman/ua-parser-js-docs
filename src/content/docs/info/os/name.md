@@ -80,6 +80,7 @@ description: "Complete list of operating system names that UAParser.js can detec
 - `Series40`
 - `Slackware`
 - `Solaris`
+- `SteamOS`
 - `SUSE`
 - `Symbian`
 - `Tizen`

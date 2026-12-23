@@ -15,12 +15,12 @@ GOOGLE_GEMINI_DEEP_RESEARCH, GOOGLE_IMAGEPROXY, GOOGLE_PAGERENDERER,
 GOOGLE_READ_ALOUD, GOOGLE_PRODUCER, GOOGLE_SITE_VERIFICATION, 
 HUBSPOT_PAGE_FETCHER, IFRAMELY, KAKAOTALK_SCRAP, KEYBASE_BOT, 
 META_EXTERNALFETCHER, META_WHATSAPP, MICROSOFT_BINGPREVIEW, 
-MICROSOFT_PREVIEW, MISTRALAI_USER, MOZ_ROGERBOT, NAVER_BLUENO, 
+MICROSOFT_PREVIEW, MISTRALAI_USER, MOONSHOT_KIMI_USER, MOZ_ROGERBOT, NAVER_BLUENO, 
 OPENAI_CHATGPT_USER, PERPLEXITY_USER, PINTEREST_BOT, SEMRUSH_SITEAUDITBOT, 
 SLACK_BOT, SLACK_BOT_LINKEXPANDING, SLACK_IMGPROXY, SNAP_URL_PREVIEW, 
 SKYPE_URIPREVIEW, TELEGRAM_BOT, UPTIMEROBOT, UPTIMEBOT, 
 VERCEL_FAVICON_BOT, VERCEL_SCREENSHOT_BOT, VERCEL_BOT, VERCEL_FLAGS, 
-VERCEL_TRACING, VIRUSTOTAL, X_TWITTERBOT, YANDEX_CALENDAR, YANDEX_DIRECT, 
+VERCEL_TRACING, VIRUSTOTAL, WARD_BOT, X_TWITTERBOT, YANDEX_CALENDAR, YANDEX_DIRECT, 
 YANDEX_DIRECTDYN, YANDEX_DIRECTFETCHER, YANDEX_FORDOMAIN, 
 YANDEX_PAGECHECKER, YANDEX_SEARCHSHOP, YANDEX_SITELINKS, 
 YANDEX_USERPROXY, ZOOM_BOT
@@ -68,6 +68,7 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Fetcher.MICROSOFT_BINGPREVIEW` | `"BingPreview"` |
 | `Extension.BrowserName.Fetcher.MICROSOFT_PREVIEW` | `"MicrosoftPreview"` |
 | `Extension.BrowserName.Fetcher.MISTRALAI_USER` | `"MistralAI-User"` |
+| `Extension.BrowserName.Fetcher.MOONSHOT_KIMI_USER` | `"Kimi-User"` |
 | `Extension.BrowserName.Fetcher.MOZ_ROGERBOT` | `"rogerbot"` |
 | `Extension.BrowserName.Fetcher.NAVER_BLUENO` | `"Blueno"` |
 | `Extension.BrowserName.Fetcher.OPENAI_CHATGPT_USER` | `"ChatGPT-User"` |
@@ -88,6 +89,7 @@ See the `BrowserName` default enum [here](/api/submodules/enums/browser-name).
 | `Extension.BrowserName.Fetcher.VERCEL_FLAGS` | `"vercelflags"` |
 | `Extension.BrowserName.Fetcher.VERCEL_TRACING` | `"verceltracing"` |
 | `Extension.BrowserName.Fetcher.VIRUSTOTAL` | `"virustotal"` |
+| `Extension.BrowserName.Fetcher.WARD_BOT` | `"WARDBot"` |
 | `Extension.BrowserName.Fetcher.X_TWITTERBOT` | `"Twitterbot"` |
 | `Extension.BrowserName.Fetcher.YANDEX_CALENDAR` | `"YandexCalendar"` |
 | `Extension.BrowserName.Fetcher.YANDEX_DIRECT` | `"YandexDirect"` |
