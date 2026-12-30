@@ -24,6 +24,12 @@ MIUI Browser is Xiaomi's web browser for its Android devices.
 Mozilla/5.0 (Linux; U; Android 4.2.2; ru-ru; 2013023 Build/HM2013023) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30 XiaoMi/MiuiBrowser/1.0
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Miui Browser";v="123", "Not:A-Brand";v="8", "Chromium";v="123"
+```
+
 ## Code Example
 
 ```js

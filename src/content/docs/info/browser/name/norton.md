@@ -36,6 +36,12 @@ These security and privacy browsers are part of Gen Digital brands:
 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Norton/130.0.0.0
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Chromium";v="124", "Norton Private Browser";v="124", "Not-A.Brand";v="99"
+```
+
 ## Code Example
 
 ```js

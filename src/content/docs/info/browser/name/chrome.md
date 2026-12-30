@@ -60,6 +60,12 @@ Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/11
 Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Google Chrome";v="111", "Not(A:Brand";v="8", "Chromium";v="111"
+```
+
 ## Code Example
 
 ```js

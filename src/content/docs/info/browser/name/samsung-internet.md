@@ -47,6 +47,12 @@ Mozilla/5.0 (Linux; Tizen 2.3; SAMSUNG SM-Z130H) AppleWebKit/537.3 (KHTML, like 
 Mozilla/5.0 (SMART-TV; Linux; Tizen 2.3) AppleWebkit/538.1 (KHTML, like Gecko) SamsungBrowser/1.0 TV Safari/538.1
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Chromium";v="125", "Not.A/Brand";v="24", "Samsung Internet";v="27.0"
+```
+
 ## Code Example
 
 ```js

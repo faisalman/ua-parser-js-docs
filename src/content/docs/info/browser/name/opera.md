@@ -66,6 +66,12 @@ Opera/9.80 (X11; Linux x86_64; U; Linux Mint; en) Presto/2.2.15 Version/10.10
 Mozilla/5.0 AppleWebKit/537.22 (KHTML, like Gecko) Chrome/25.0.1364.123 Mobile Safari/537.22 OPR/14.0.1025.52315
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Opera";v="116", "Chromium";v="131", "Not_A Brand";v="24"
+```
+
 ## Code Example
 
 ```js

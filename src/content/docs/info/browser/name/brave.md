@@ -35,6 +35,12 @@ Brave/4.5.16 CFNetwork/893.13.1 Darwin/17.3.0 (x86_64)
 Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4.2 Mobile/15E148 Safari/604.1 Brave
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Not A(Brand";v="8", "Chromium";v="132", "Brave";v="132"
+```
+
 ## Code Example
 
 ```js

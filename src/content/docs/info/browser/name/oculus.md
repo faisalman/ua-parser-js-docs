@@ -26,6 +26,12 @@ Mozilla/5.0 (Linux; Android 7.0; SM-G920I Build/NRD90M) AppleWebKit/537.36 (KHTM
 Mozilla/5.0 (Linux; Android 10; Quest 2) AppleWebKit/537.36 (KHTML, like Gecko) OculusBrowser/15.0.0.0.22.280317669 SamsungBrowser/4.0 Chrome/89.0.4389.90 VR Safari/537.36
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Chromium";v="130", "Oculus Browser";v="36", "Not?A_Brand";v="99"
+```
+
 ## Code Example
 
 ```js

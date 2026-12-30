@@ -42,6 +42,14 @@ UAParser.js detects these Opera products, editions, and historical mobile names 
 Opera/9.80 (Android 2.3.5; Linux; Opera Mobi/ADR-1111101157; U; de) Presto/2.9.201 Version/11.50
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "OperaMobile";v="86", ";Not A Brand";v="99", "Opera";v="115", "Chromium";v="130"
+
+Sec-CH-UA: "Chromium";v="132", "OperaMobile";v="87", "Opera";v="117", " Not A;Brand";v="99"
+```
+
 ## Code Example
 
 ```js

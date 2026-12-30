@@ -52,6 +52,12 @@ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)
 Mozilla/5.0 (Linux; Android 10; Redmi Note 8 Pro Build/QP1A.190711.020) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.5790.168 Mobile Safari/537.36 OPX/2
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Chromium";v="128", "Not;A=Brand";v="24", "Opera GX";v="114"
+```
+
 ## Code Example
 
 ```js

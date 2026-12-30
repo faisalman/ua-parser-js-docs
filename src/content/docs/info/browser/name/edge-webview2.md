@@ -39,6 +39,12 @@ UAParser.js separates Microsoft's legacy, current, mobile, and embedded browser 
 Mozilla/5.0 (Linux; Android 11; SM-G991B Build/RP1A.200720.012; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/91.0.4472.120 Mobile Safari/537.36 EdgW/1.0
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: " Not;A Brand";v="99", "Microsoft Edge";v="103", "Chromium";v="103", "Microsoft Edge WebView2";v="104"
+```
+
 ## Code Example
 
 ```js

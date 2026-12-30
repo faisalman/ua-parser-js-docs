@@ -37,6 +37,12 @@ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, lik
 Mozilla/5.0 (Linux; Android 8.1.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/92.0.4515.131 Mobile DuckDuckGo/5 Safari/537.36
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "DuckDuckGo";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+```
+
 ## Code Example
 
 ```js

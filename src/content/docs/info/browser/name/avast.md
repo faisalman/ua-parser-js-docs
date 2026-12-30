@@ -38,6 +38,12 @@ These security and privacy browsers are part of Gen Digital brands:
 Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/72.0.3626.121 Safari/537.36 Avast/72.0.1174.122
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Avast Secure Browser";v="131", "Chromium";v="131", "Not_A Brand";v="24"
+```
+
 ## Code Example
 
 ```js

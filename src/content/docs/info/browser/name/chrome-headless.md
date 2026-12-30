@@ -46,6 +46,12 @@ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like 
 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome Safari/537.36
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Chromium";v="124", "HeadlessChrome";v="124", "Not-A.Brand";v="99"
+```
+
 ## Code Example
 
 ```js

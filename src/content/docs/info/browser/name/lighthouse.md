@@ -23,6 +23,12 @@ description: "Lighthouse is Google's Blink-based web auditing tool that runs Chr
 Mozilla/5.0 (Linux; Android 7.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4590.2 Mobile Safari/537.36 Chrome-Lighthouse
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Chromium";v="119", "Google Chrome";v="119", "Lighthouse";v="11.5.0"
+```
+
 ## Code Example
 
 ```js

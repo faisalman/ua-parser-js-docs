@@ -37,6 +37,12 @@ These security and privacy browsers are part of Gen Digital brands:
 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36 Avira/129.0.0.0
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Chromium";v="124", "Avira Secure Browser";v="124", "Not-A.Brand";v="99"
+```
+
 ## Code Example
 
 ```js

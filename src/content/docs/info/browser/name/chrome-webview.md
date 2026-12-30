@@ -44,6 +44,12 @@ Android changed WebView to a [Chromium](/info/browser/name/chromium)-based imple
 Mozilla/5.0 (Linux; Android 5.1.1; Nexus 5 Build/LMY48B; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/43.0.2357.65 Mobile Safari/537.36
 ```
 
+## Client Hints Examples
+
+```sh
+Sec-CH-UA: "Android WebView";v="123", "Not:A-Brand";v="8", "Chromium";v="123"
+```
+
 ## Code Example
 
 ```js
